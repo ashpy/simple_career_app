@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "INT_REA_01",
+    "text": "I enjoy working with tools, machines, or equipment.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_02",
+    "text": "I prefer hands-on activities rather than sitting at a desk.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_03",
+    "text": "I like fixing, repairing, or assembling things.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_04",
+    "text": "I enjoy outdoor physical tasks.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_05",
+    "text": "I feel confident using mechanical devices.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_06",
+    "text": "I like activities that involve building or constructing.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_07",
+    "text": "I enjoy practical, real-world tasks more than theory.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_08",
+    "text": "I like working with my hands.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_09",
+    "text": "I prefer activities that involve movement and physical engagement.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_REA_10",
+    "text": "I enjoy learning how machines or devices work.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Realistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_01",
+    "text": "I enjoy solving problems that require careful thinking.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_02",
+    "text": "I like analyzing data or situations.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_03",
+    "text": "I enjoy researching topics deeply.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_04",
+    "text": "I prefer tasks that require logic and investigation.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_05",
+    "text": "I enjoy experimenting or testing ideas.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_06",
+    "text": "I like understanding how things work behind the scenes.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_07",
+    "text": "I enjoy academic or scientific challenges.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_08",
+    "text": "I like tasks where I must observe patterns and draw conclusions.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_09",
+    "text": "I feel comfortable exploring abstract concepts.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_INV_10",
+    "text": "I like activities involving research or analysis.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Investigative",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_01",
+    "text": "I enjoy drawing, painting, or designing things.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_02",
+    "text": "I like expressing myself creatively.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_03",
+    "text": "I enjoy activities involving music, dance, or theatre.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_04",
+    "text": "I prefer open-ended tasks rather than fixed rules.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_05",
+    "text": "I enjoy creating original ideas or content.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_06",
+    "text": "I like exploring imaginative or abstract ideas.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_07",
+    "text": "I prefer artistic or aesthetic activities.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_08",
+    "text": "I enjoy storytelling, writing, or creative displays.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_09",
+    "text": "I feel drawn to colors, shapes, or creative styles.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_ART_10",
+    "text": "I enjoy brainstorming unconventional ideas.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Artistic",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_01",
+    "text": "I enjoy helping others solve their problems.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_02",
+    "text": "I like teaching, mentoring, or guiding people.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_03",
+    "text": "I enjoy team-based tasks and collaboration.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_04",
+    "text": "I like listening to people and understanding their needs.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_05",
+    "text": "I prefer activities that involve working with groups.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_06",
+    "text": "I enjoy community work or volunteering.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_07",
+    "text": "I like motivating or encouraging others.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_08",
+    "text": "I feel comfortable talking with new people.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_09",
+    "text": "I enjoy supporting others in their growth.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_SOC_10",
+    "text": "I prefer people-focused work over technical tasks.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Social",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_01",
+    "text": "I enjoy leading projects or groups.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_02",
+    "text": "I like convincing or persuading people.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_03",
+    "text": "I enjoy taking initiative on new ideas.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_04",
+    "text": "I feel comfortable making decisions quickly.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_05",
+    "text": "I like competition and challenges.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_06",
+    "text": "I enjoy activities that involve planning or organizing.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_07",
+    "text": "I like taking risks to achieve bigger rewards.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_08",
+    "text": "I enjoy influencing others with my ideas.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_09",
+    "text": "I prefer leadership roles.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_ENT_10",
+    "text": "I enjoy business-related activities.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Enterprising",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_01",
+    "text": "I enjoy organizing information and keeping things structured.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_02",
+    "text": "I prefer clear rules and defined tasks.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_03",
+    "text": "I like working with numbers, data, or records.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_04",
+    "text": "I enjoy maintaining schedules or lists.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_05",
+    "text": "I like processes that require accuracy and attention to detail.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_06",
+    "text": "I prefer predictable tasks over unpredictable ones.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_07",
+    "text": "I enjoy documentation or record-keeping.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_08",
+    "text": "I feel comfortable working with forms or tables.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_09",
+    "text": "I like following systematic procedures.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "INT_CON_10",
+    "text": "I prefer routine-based activities.",
+    "scale": "likert_5",
+    "domain": "interest",
+    "subdomain": "Conventional",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_01",
+    "text": "I can solve numerical problems quickly.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_02",
+    "text": "I am comfortable working with numbers.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_03",
+    "text": "I can calculate totals or percentages mentally.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_04",
+    "text": "I find numerical patterns easy to understand.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_05",
+    "text": "I enjoy solving math puzzles.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_06",
+    "text": "I can compare quantities easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_07",
+    "text": "I am good at interpreting numerical charts.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_08",
+    "text": "I can estimate values accurately.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_09",
+    "text": "I enjoy solving financial or accounting problems.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_NUM_10",
+    "text": "I can apply formulas correctly during problem solving.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Numerical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_01",
+    "text": "I can identify patterns easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_02",
+    "text": "I enjoy solving logical puzzles.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_03",
+    "text": "I can understand cause‑and‑effect relationships.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_04",
+    "text": "I am good at drawing conclusions from given information.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_05",
+    "text": "I like problems that require reasoning rather than memorization.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_06",
+    "text": "I can evaluate arguments logically.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_07",
+    "text": "I can follow multi-step reasoning.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_08",
+    "text": "I am comfortable with analytical thinking.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_09",
+    "text": "I enjoy tasks that involve deduction.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_LOG_10",
+    "text": "I find logic‑based games or tasks interesting.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Logical",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_01",
+    "text": "I can understand written information easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_02",
+    "text": "I can express my ideas clearly in words.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_03",
+    "text": "I enjoy reading articles or books.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_04",
+    "text": "I understand complex instructions quickly.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_05",
+    "text": "I can summarize information in my own words.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_06",
+    "text": "I am good at learning new vocabulary.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_07",
+    "text": "I enjoy discussions involving language or communication.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_08",
+    "text": "I can identify the main idea in a paragraph easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_09",
+    "text": "I can detect grammar or spelling errors.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_VER_10",
+    "text": "I find reading comprehension easy.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Verbal",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_01",
+    "text": "I can visualize objects from different angles.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_02",
+    "text": "I understand maps and diagrams easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_03",
+    "text": "I enjoy solving jigsaw puzzles.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_04",
+    "text": "I can mentally rotate shapes or objects.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_05",
+    "text": "I am good at imagining layouts in space.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_06",
+    "text": "I can understand 3D structures from 2D drawings.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_07",
+    "text": "I enjoy tasks involving design or spatial arrangement.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_08",
+    "text": "I can navigate new places easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_09",
+    "text": "I find it easy to interpret floor plans.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_SPA_10",
+    "text": "I can visualize how parts fit together.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Spatial",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_01",
+    "text": "I can generate new ideas easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_02",
+    "text": "I enjoy brainstorming unusual solutions.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_03",
+    "text": "I can think of multiple ways to solve a problem.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_04",
+    "text": "I can combine unrelated ideas creatively.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_05",
+    "text": "I prefer open-ended tasks that allow creativity.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_06",
+    "text": "I enjoy thinking outside conventional patterns.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_07",
+    "text": "I can imagine alternative perspectives to problems.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_08",
+    "text": "I find new approaches when old ones fail.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_09",
+    "text": "I enjoy improvising when needed.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_CRE_10",
+    "text": "I like experimenting with creative tasks.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "CreativeApt",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_01",
+    "text": "I can remember facts easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_02",
+    "text": "I can recall details of events clearly.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_03",
+    "text": "I remember instructions given to me.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_04",
+    "text": "I can retain information after reading.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_05",
+    "text": "I can memorize numbers or sequences easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_06",
+    "text": "I remember names and faces.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_07",
+    "text": "I can recall information after a long time.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_08",
+    "text": "I remember what I learn without needing repetition.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_09",
+    "text": "I retain concepts after studying once.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MEM_10",
+    "text": "I recall things I hear in lectures or explanations.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "Memory",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_01",
+    "text": "I can perform tasks requiring hand‑eye coordination.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_02",
+    "text": "I am good at operating simple tools.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_03",
+    "text": "I enjoy activities that involve using my hands.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_04",
+    "text": "I can assemble objects or devices easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_05",
+    "text": "I can do precise manual tasks.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_06",
+    "text": "I enjoy activities like crafting, repairing, or fixing things.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_07",
+    "text": "I can control hand movements accurately.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_08",
+    "text": "I can handle objects carefully without errors.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_09",
+    "text": "I like practical tasks involving manual work.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_MAN_10",
+    "text": "I can learn manual techniques quickly.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "ManualSkill",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_01",
+    "text": "I understand charts and graphs quickly.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_02",
+    "text": "I can identify trends in data.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_03",
+    "text": "I can interpret data tables easily.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_04",
+    "text": "I understand basic data relationships.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_05",
+    "text": "I enjoy tasks involving analysis of information.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_06",
+    "text": "I find it easy to compare datasets.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_07",
+    "text": "I can draw conclusions from data.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_08",
+    "text": "I am comfortable working with data‑related tasks.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_09",
+    "text": "I can identify errors or inconsistencies in data.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "APT_DAT_10",
+    "text": "I can understand simple statistical information.",
+    "scale": "likert_5",
+    "domain": "aptitude",
+    "subdomain": "DataSense",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_01",
+    "text": "I enjoy trying out new experiences or activities.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_02",
+    "text": "I am curious about different ideas and perspectives.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_03",
+    "text": "I like exploring creative or imaginative concepts.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_04",
+    "text": "I enjoy learning about subjects outside my comfort zone.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_05",
+    "text": "I am open to unconventional ways of thinking.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_06",
+    "text": "I enjoy activities that stimulate my imagination.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_07",
+    "text": "I like experimenting with new hobbies or approaches.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_08",
+    "text": "I find it exciting to explore new environments.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_09",
+    "text": "I appreciate art, creativity, and innovation.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_OPE_10",
+    "text": "I prefer variety over routine.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Openness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_01",
+    "text": "I complete tasks carefully and thoroughly.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_02",
+    "text": "I like planning my work before starting.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_03",
+    "text": "I stay committed to long-term goals.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_04",
+    "text": "I manage my time well.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_05",
+    "text": "I take responsibility for my actions.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_06",
+    "text": "I remain organized in most situations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_07",
+    "text": "I follow through on commitments.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_08",
+    "text": "I work steadily without getting distracted.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_09",
+    "text": "I pay attention to details.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_CON_10",
+    "text": "I prefer structured and efficient work processes.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Conscientiousness",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_01",
+    "text": "I enjoy being around people and socializing.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_02",
+    "text": "I feel energized when interacting with others.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_03",
+    "text": "I am comfortable starting conversations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_04",
+    "text": "I express my thoughts openly in groups.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_05",
+    "text": "I like being part of group activities.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_06",
+    "text": "I enjoy participating in lively discussions.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_07",
+    "text": "I feel comfortable speaking in front of others.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_08",
+    "text": "I prefer jobs that involve meeting people.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_09",
+    "text": "I make friends easily.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_EXT_10",
+    "text": "I enjoy environments that are active and dynamic.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Extraversion",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_01",
+    "text": "I try to understand the feelings of others.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_02",
+    "text": "I am patient and cooperative.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_03",
+    "text": "I prefer resolving conflicts peacefully.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_04",
+    "text": "I am willing to support others when they need help.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_05",
+    "text": "I try to be polite and considerate.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_06",
+    "text": "I avoid hurting others’ feelings.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_07",
+    "text": "I enjoy working harmoniously in teams.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_08",
+    "text": "I try to listen actively during conversations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_09",
+    "text": "I handle disagreements with empathy.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_AGR_10",
+    "text": "I value kindness and cooperation.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "Agreeableness",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_01",
+    "text": "I remain calm even in stressful situations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_02",
+    "text": "I can handle pressure without getting overwhelmed.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_03",
+    "text": "I control my emotions effectively.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_04",
+    "text": "I do not get upset over small issues.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_05",
+    "text": "I bounce back quickly after setbacks.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_06",
+    "text": "I stay balanced in challenging situations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_07",
+    "text": "I manage frustration in a healthy way.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_08",
+    "text": "I remain focused during emotional situations.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_09",
+    "text": "I handle criticism without feeling discouraged.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "PER_EMO_10",
+    "text": "I stay positive even when things go wrong.",
+    "scale": "likert_5",
+    "domain": "personality",
+    "subdomain": "EmotionalStability",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_01",
+    "text": "I learn best by seeing diagrams or charts.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_02",
+    "text": "I prefer visuals such as maps, images, or infographics.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_03",
+    "text": "I remember information better when it is presented visually.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_04",
+    "text": "I organize ideas using mind maps or sketches.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_05",
+    "text": "I like color-coding my notes for better clarity.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_06",
+    "text": "I understand concepts faster through pictures than text.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_07",
+    "text": "I prefer instructions with visual examples.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_08",
+    "text": "I enjoy learning through videos or illustrations.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_09",
+    "text": "I find it helpful to visualize problems before solving them.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_VIS_10",
+    "text": "I remember faces better than names.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Visual",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_01",
+    "text": "I learn best by listening to explanations.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_02",
+    "text": "I remember conversations clearly.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_03",
+    "text": "I enjoy discussions and verbal explanations.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_04",
+    "text": "I prefer listening to instructions rather than reading them.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_05",
+    "text": "I can follow audio-based learning easily.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_06",
+    "text": "I like explaining ideas aloud to understand them better.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_07",
+    "text": "I enjoy podcasts, lectures, and verbal content.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_08",
+    "text": "I can recall information I hear more than what I read.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_09",
+    "text": "I participate actively in classroom discussions.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_AUD_10",
+    "text": "I understand tone and voice cues easily.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Auditory",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_01",
+    "text": "I learn best by doing or experiencing things.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_02",
+    "text": "I prefer hands-on activities over reading or listening.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_03",
+    "text": "I enjoy experiments, models, or physical demonstrations.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_04",
+    "text": "I understand concepts better when I apply them physically.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_05",
+    "text": "I get restless if I sit still for long periods.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_06",
+    "text": "I prefer learning that involves movement or activity.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_07",
+    "text": "I remember things better through actions than words.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_08",
+    "text": "I enjoy sports, dance, or other physical activities.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_09",
+    "text": "I like using gestures or physical engagement when learning.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_KIN_10",
+    "text": "I enjoy building, assembling, or crafting things.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "Kinesthetic",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_01",
+    "text": "I learn best by reading and taking notes.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_02",
+    "text": "I prefer written instructions.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_03",
+    "text": "I remember information when I rewrite or summarize it.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_04",
+    "text": "I often make detailed notes while studying.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_05",
+    "text": "I enjoy reading books, articles, or manuals.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_06",
+    "text": "I understand written explanations more easily than spoken ones.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_07",
+    "text": "I like organizing information using lists.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_08",
+    "text": "I prefer writing ideas down to understand them clearly.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_09",
+    "text": "I remember things better when I write them.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "LRN_REA_10",
+    "text": "I enjoy studying through text-based learning materials.",
+    "scale": "likert_5",
+    "domain": "learning",
+    "subdomain": "ReadWrite",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_01",
+    "text": "I enjoy coming up with new business ideas.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_02",
+    "text": "I feel confident taking calculated risks.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_03",
+    "text": "I like leading initiatives and taking charge.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_04",
+    "text": "I often think of ways to improve products or services.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_05",
+    "text": "I enjoy solving real-world problems with innovative ideas.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_06",
+    "text": "I prefer being my own boss rather than following strict instructions.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_07",
+    "text": "I feel comfortable making independent decisions.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_08",
+    "text": "I enjoy identifying opportunities in everyday situations.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_09",
+    "text": "I like persuading people about my ideas.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "MND_ENT_10",
+    "text": "I feel motivated to start new projects or ventures.",
+    "scale": "likert_5",
+    "domain": "mindset",
+    "subdomain": "Entrepreneurial",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_01",
+    "text": "I try to complete tasks even when they are difficult.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_02",
+    "text": "I stay focused on my goals over long periods of time.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_03",
+    "text": "I follow routines regularly.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_04",
+    "text": "I try to work steadily without giving up.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_05",
+    "text": "I stay committed to tasks even when bored.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_06",
+    "text": "I maintain discipline in most activities.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_07",
+    "text": "I stay consistent even when results are slow.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_08",
+    "text": "I complete work even when no one is supervising.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_09",
+    "text": "I avoid procrastinating important tasks.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  },
+  {
+    "id": "CON_CON_10",
+    "text": "I can maintain habits once I start them.",
+    "scale": "likert_5",
+    "domain": "consistency",
+    "subdomain": "Consistency",
+    "weight": 1
+  }
+]
